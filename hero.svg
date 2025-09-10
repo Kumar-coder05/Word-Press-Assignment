@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#07102A"/><stop offset="1" stop-color="#0A1A44"/></linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#g)"/>
+  <g transform="translate(80,60)" fill="#fff" font-family="Merriweather, serif">
+    <text x="0" y="60" font-size="40">LAW OFFICES OF B S PRASHANTH & ASSOCIATES</text>
+    <text x="0" y="110" font-size="20" opacity="0.9">Advocates & Notaries — Advocate & Notary with 33+ years experience</text>
+  </g>
+  <g transform="translate(820,40)" fill="#C5A45F">
+    <rect x="0" y="0" width="260" height="260" rx="12" fill="#0a1a44" opacity="0.15"></rect>
+    <circle cx="130" cy="120" r="70" fill="#C5A45F" opacity="0.06"/>
+  </g>
+</svg>
